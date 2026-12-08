@@ -1,32 +1,15 @@
-# React + TypeScript + Vite
+Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple and user-friendly expense tracker built to help manage daily spending and keep track of personal finances.
 
-Currently, two official plugins are available:
+This project allows users to create an account, add their expenses, and view their spending in one place. The goal is to make managing money easier through a clean and organized dashboard.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Technologies Used:
 
-## React Compiler
+React
+TypeScript
+Vite
+CSS
+Supabase
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+I created this project to practice building a full-stack web application and learn more about React, TypeScript, and database integration. I also wanted to build something practical that could help with everyday money management. I plan to keep working on it and trying to improve it and make it more detailed and user-friendly.
